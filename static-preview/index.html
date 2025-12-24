@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShiftSphere Portal Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">ShiftSphere</div>
+    <nav class="nav-links">
+      <a href="#landing">Home</a>
+      <a href="#company">Company portal</a>
+      <a href="#admin">Admin portal</a>
+      <a class="primary" href="#login">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="landing" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Event staffing made simple</p>
+        <h1>Plan, submit, and approve shifts in one shared workspace.</h1>
+        <p class="lead">Companies create requests, admins approve in minutes, and approved events instantly sync to the ShiftSphere mobile app used by your teams.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#company">Open company dashboard</a>
+          <a class="btn ghost" href="#admin">View admin queue</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-header">
+          <div>
+            <p class="eyebrow">Upcoming</p>
+            <h3>VIP Concert Front of House</h3>
+          </div>
+          <span class="status success">Approved</span>
+        </div>
+        <p class="muted">Downtown Arena — Jan 15, 5:00 PM - 11:00 PM</p>
+        <div class="pill-row">
+          <span class="pill">12 Ushers</span>
+          <span class="pill">2 Team Leads</span>
+          <span class="pill">Smart casual</span>
+        </div>
+        <div class="card-footer">
+          <div>
+            <p class="label">Company</p>
+            <strong>Northstar Events</strong>
+          </div>
+          <a class="link" href="#">View in mobile app →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="company" class="panel">
+      <div class="panel-header">
+        <div>
+          <p class="eyebrow">Company portal</p>
+          <h2>Create and submit staffing requests</h2>
+          <p class="muted">Draft, validate, and resubmit with full visibility into approval status.</p>
+        </div>
+        <a class="btn primary" href="#login">New request</a>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <div class="card-header space-between">
+            <div>
+              <p class="eyebrow">Draft</p>
+              <h3>Product Launch Night</h3>
+            </div>
+            <span class="status">Draft</span>
+          </div>
+          <p class="muted">City Hall — Mar 3, 6:00 PM - 10:00 PM</p>
+          <ul class="details">
+            <li><strong>Headcount:</strong> 8 ushers, 1 team lead</li>
+            <li><strong>Languages:</strong> English, Spanish</li>
+            <li><strong>Dress code:</strong> Black attire</li>
+          </ul>
+          <div class="card-footer">
+            <button class="btn ghost">Edit</button>
+            <button class="btn primary">Submit</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header space-between">
+            <div>
+              <p class="eyebrow">Rejected</p>
+              <h3>Corporate Gala</h3>
+            </div>
+            <span class="status danger">Rejected</span>
+          </div>
+          <p class="muted">Harbor Convention Center — Feb 22</p>
+          <div class="note">
+            <p class="label">Rejection reason</p>
+            <p>Budget range missing. Please add contact and updated budget for review.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn ghost">Edit &amp; resubmit</button>
+          </div>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-step">
+          <span class="dot"></span>
+          <div>
+            <p class="label">Draft</p>
+            <p>Create request with requirements and attachments.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <span class="dot active"></span>
+          <div>
+            <p class="label">Pending</p>
+            <p>Admins review and respond quickly with notes.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <span class="dot"></span>
+          <div>
+            <p class="label">Approved</p>
+            <p>Event becomes visible in the mobile app instantly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin" class="panel darker">
+      <div class="panel-header">
+        <div>
+          <p class="eyebrow">Admin portal</p>
+          <h2>Approve or reject with context</h2>
+          <p class="muted">Search, filter, and audit every decision with clear rejection reasons.</p>
+        </div>
+        <a class="btn ghost" href="#login">Open pending queue</a>
+      </div>
+      <div class="grid three">
+        <div class="card">
+          <div class="card-header space-between">
+            <div>
+              <p class="eyebrow">Pending</p>
+              <h3>City Marathon Checkpoints</h3>
+            </div>
+            <span class="status warning">Pending</span>
+          </div>
+          <p class="muted">Filters: City = Austin · Date = Apr 12</p>
+          <ul class="details">
+            <li><strong>Slots:</strong> 30 ushers, 4 team leads</li>
+            <li><strong>Notes:</strong> Rain jackets provided</li>
+            <li><strong>Contact:</strong> Dana Carter · (555) 123-7777</li>
+          </ul>
+          <div class="card-footer">
+            <button class="btn ghost">Reject</button>
+            <button class="btn primary">Approve</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header space-between">
+            <div>
+              <p class="eyebrow">User management</p>
+              <h3>Company user controls</h3>
+            </div>
+            <span class="status success">Active</span>
+          </div>
+          <p class="muted">Activate or deactivate company access instantly.</p>
+          <div class="pill-row">
+            <span class="pill">company@demo.com</span>
+            <span class="pill success">Active</span>
+            <span class="pill danger">Suspended</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header space-between">
+            <div>
+              <p class="eyebrow">Audit log</p>
+              <h3>Decision history</h3>
+            </div>
+            <span class="status">Logs</span>
+          </div>
+          <p class="muted">Timestamped approvals, rejections, and user changes for compliance.</p>
+          <ul class="details">
+            <li>Admin approved "VIP Concert" · 1:42 PM</li>
+            <li>Admin rejected "Corporate Gala" · Reason updated</li>
+            <li>User deactivated: john@events.io</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="login" class="panel minimal">
+      <div class="login-card">
+        <h2>Sign in to continue</h2>
+        <p class="muted">Use your company email and password. Admins sign in with elevated access.</p>
+        <form class="form-grid">
+          <label>
+            <span class="label">Email</span>
+            <input type="email" placeholder="you@company.com" />
+          </label>
+          <label>
+            <span class="label">Password</span>
+            <input type="password" placeholder="••••••••" />
+          </label>
+          <button class="btn primary" type="button">Sign in</button>
+        </form>
+        <p class="small">Need an account? <a href="#">Register as company</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© ShiftSphere — Unified staffing for field teams.</div>
+    <div class="links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+    </div>
+  </footer>
+</body>
+</html>

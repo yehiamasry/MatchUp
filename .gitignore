@@ -1,0 +1,9 @@
+node_modules
+.next
+.env
+.env.local
+npm-debug.log*
+dist
+artifacts
+coverage
+.DS_Store
